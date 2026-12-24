@@ -8,7 +8,8 @@ The dashboard transforms raw e-commerce data into meaningful business insights t
 
 ## 📸 Dashboard Preview
 
-<img width="1097" height="570" alt="image" src="https://github.com/user-attachments/assets/ee9ce117-942b-4620-995f-fc5899cf69be" />
+<img width="1097" height="577" alt="image" src="https://github.com/user-attachments/assets/84e5872b-32fe-49d8-b072-26528b8396c6" />
+
 
 
 ## 📈 Key Performance Indicators (KPIs)
